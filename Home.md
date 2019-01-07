@@ -2,7 +2,7 @@
 
 ## Week 1
 ### Day 1: Setup + Intro to the Internet & Design Principles
-> 0. Intro and Setup, 01. Internet 101, 02. HTML, 03. CSS
+> 0. Intro, Design Principles, Internet 101, Setup, Terminal, Git Version Control
 * HW
 	* Exercises 1–3
 	* Begin Project 1
