@@ -1,7 +1,7 @@
 # Schedule
 
 ## Week 1
-### Day 1: HTML and CSS Basics
+### Day 1: Setup + Intro to the Internet & Design Principles
 > 0. Intro and Setup, 01. Internet 101, 02. HTML, 03. CSS
 * HW
 	* Exercises 1–3
