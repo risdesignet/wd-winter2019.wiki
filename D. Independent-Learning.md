@@ -150,3 +150,100 @@ Complete Sections 1-6. You are not required to watch Sections 7 & 8, as these co
   * 4.5 Accessibility and ARIA	1:50
   * 4.6 CSS style guides	5:05
   * 4.7 Refactor	4:52
+
+## 5. [CSS Animation](https://www.lynda.com/CSS-tutorials/Welcome/439683/461516-4.html?srchtrk=index%3a14%0alinktypeid%3a2%0aq%3acss%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2	) by Val Head
+1. Overview of CSS Transitions
+  * 1.1 CSS transform basics	4:15
+  * 1.2 Simple 3D transforms	4:06
+  * 1.3 CSS transitions	4:15
+2. Understanding CSS Animations
+  * 2.1 Animation basics	5:35
+  * 2.2 Use animation-delay and animation-fill-mode	5:07
+  * 2.3 Use animation-direction	4:00
+  * 2.4 Timing functions and easing	7:53
+3. CSS Animation Building Blocks
+  * 3.1 Infintely looping animation	5:05
+  * 3.3 Animate an element into place	5:52
+  * 3.4 Pause and play with animation-play-state	4:06
+  * 3.5 Animate 3D transforms	5:46
+  * 3.6 Prepare an image to use as sprite	4:14
+  * 3.7 Animate sprite images with steps	4:03
+  * 3.8 Chain multiple animations	5:44
+4. Applying CSS Animations to SVG
+  * 4.1 Prepare an SVG for animation	4:02
+  * 4.2 Export SVG from Illustrator	5:37
+  * 4.3 Animate SVG with CSS	7:25
+5. Performance, Browser Support, and Fallbacks
+  * 5.1 When to use CSS animations	5:28
+  * 5.2 High-performance animations	4:48
+  * 5.3 Code organization and fallbacks	3:19
+6. Tools for Creating CSS Animations
+  * 6.1 Helpful online tools for animations	2:38
+  * 6.2 Using browsers' animation inspection tools	4:22
+
+## 6. [Learning Git and Github](https://www.lynda.com/Git-tutorials/Up-Running-Git-GitHub/409275-2.html?srchtrk=index%3a3%0alinktypeid%3a2%0aq%3agit+essentials%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Ray Villalobos
+1. Getting Started
+  * 1.1 Installing Git on a Mac	3:19
+  * 1.2 Installing Git on a PC	1:01
+  * 1.3 Initializing, adding, committing, and status	7:00
+  * 1.4 Working with the staging environment	7:46
+  * 1.5 Deleting files	7:31
+  * 1.6 Managing you log	8:49
+  * 1.7 Controlling state with branches	7:14
+2. Working with Github Projects
+  * 2.1 Analyzing a GitHub project structure	8:31
+  * 2.2 Closing a GitHub repo	7:09
+  * 2.3 Cloning individual branches	12:54
+  * 2.4 Using a GitHub branch as a template	5:42
+
+## 7. [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen
+1. JavaScript: An Introduction
+  * 1.1 What is JavaScript?	2:38
+  * 1.2 How does JavaScript relate to Java?	2:00
+  * 1.3 Navigating the JavaScript landscape	3:49
+2. The Basics
+  * 2.1 Tools for JavaScript development	2:23
+  * 2.2 Introducing the browser console	10:31
+  * 2.3 Add inline JavaScript to a HTML document	4:47
+  * 2.4 Add JavaScript in an external file	4:57
+  * 2.5 How to write JavaScript: A crash course	4:24
+3. Working with data
+  * 3.1 Variables: The catch-all containers of JavaScript	6:11
+  * 3.2 Data types in JavaScript	4:02
+  * 3.3 Arithmetic operators and math	4:13
+  * 3.4 Working with strings and numbers	2:37
+  * 3.5 Conditional statements and logic	5:42
+  * 3.6 Advanced conditions and logic	3:27
+  * 3.7 Arrays	2:20
+  * 3.8 Properties and methods in arrays	7:56
+4. Functions and Objects
+  * 4.1 Functions in JavaScript	3:28
+  * 4.2 Build a basic function	3:29
+  * 4.3 Add arguments to the function	2:30
+  * 4.4 Return values from a function	3:54
+  * 4.5 Anonymous functions	5:11
+  * 4.6 Immediately invoked functional expressions	4:14
+  * 4.7 Variable scope	3:17
+  * 4.8 ES2015: let and const	6:12
+  * 4.9 Make sense of objects	3:19
+  * 4.10 Object constructors	6:16
+  * 4.11 Sidebar: Dot and bracket notation	2:44
+  * 4.12 Closures	8:11
+5. JavaScript and the DOM, Part 1: Changing DOM Elements
+  * 5.1 DOM: The document object model	4:00
+  * 5.2 Target elements in the DOM with querySelector methods	5:52
+  * 5.3 Access and change elements	4:33
+  * 5.4 Access and change classes	3:45
+  * 5.5 Access and change attributes	4:53
+  * 5.6 Add DOM elements	6:56
+  * 5.7 Apply inline CSS to an element	6:32
+7. JavaScript and the DOM, Part 2: Events
+  * 7.1 What are DOM events?	1:31
+  * 7.2 Some typical DOM events	1:59
+  * 7.3 Trigger functions with event handlers	5:15
+  * 7.4 Add and use event listeners	6:51
+  * 7.5 Pass arguments via event listeners	4:30
+9. Loops
+  * 9.1 Loops	3:37
+  * 9.2 Looping through arrays	4:07
+  * 9.3 Break and continue loops	7:09
