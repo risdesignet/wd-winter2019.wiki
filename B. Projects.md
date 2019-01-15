@@ -48,27 +48,22 @@ repository-name(root)
 * Due **Wednesday February 6**
 
 
-
-
-## Project 3: Expand
->Determine your own final project. You may begin a new project from scratch, or choose to expand upon a previous project or exercise. Your decisions in how to organize the content, format it, navigate through it, and interact with it should carefully reflect your concept.
-
-1. Plan (Sketch a sitemap, categorize your content)
-2. Design (Consider your layout, typography, and palette)
-3. Develop (Leverage your combined knowledge of HTML, CSS and JavaScript)
-4. Test your website (Design the responsive behavior of the site and test across devices, including phones)
-* Due **Monday February 4**
-
-
-
-## Project 2: A Record
+## Project 3: A Record
 >Choose a span of time to represent as a multi-page website. This might be your personal history (every year of your life), your activities over a 7 day week, or a 24-hour period.
 * Gather data and contents (imagery, etc.) Consider different forms of media.
 * Determine a navigational system suitable for your framework: is it linear or modular? How do you build a sequence?
 * How do you express the passage or experience of time? What is the website about?
 * Pay close attention to the user experience. What information orients / disorients?
 * Incorporate at least one interactive element using jQuery / JavaScript.
-* Due **Tuesday January 22**
+* Due **Monday February 4**
+
+## 2: (De)design Systems
+Choose and study a “default” of the web and either enhance it or subvert it. Whether you are subverting or enhancing the behavior, be deliberate; the site should demonstrate self-consciousness in its mode of construction.
+* Pick a system, convention, or trend of the web (either past or present.) Study its iterations.
+* What is / is not communicated with this? What audiences does it assume? What systems does it support / not support?
+* Determine an approach to illustrate your findings.
+* Develop your site in HTML, CSS, and JavaScript. How does the visual and interactive language support the content?
+* Due **Monday January 22.**
 
 ## Project 1: Styling Lyrics
 >Choose a text and use web technologies as an expressive platform for it using HTML & CSS
