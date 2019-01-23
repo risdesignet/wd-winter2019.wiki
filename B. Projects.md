@@ -55,7 +55,7 @@ repository-name(root)
 * How do you express the passage or experience of time? What is the website about?
 * Pay close attention to the user experience. What information orients / disorients?
 * Incorporate at least one interactive element using jQuery / JavaScript.
-* Due **Monday February 4**
+* Due **Monday January 28**
 
 ## 2: (De)design Systems
 Choose and study a “default” of the web and either enhance it or subvert it. Whether you are subverting or enhancing the behavior, be deliberate; the site should demonstrate self-consciousness in its mode of construction.

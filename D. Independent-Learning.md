@@ -247,3 +247,9 @@ Complete Sections 1-6. You are not required to watch Sections 7 & 8, as these co
   * 9.1 Loops	3:37
   * 9.2 Looping through arrays	4:07
   * 9.3 Break and continue loops	7:09
+
+## 8. [JavaScript and JSON](https://www.lynda.com/JavaScript-tutorials/Welcome/114901/125757-4.html) by Ray Villalobos (Sections 1-4).
+
+## 9. [JavaScript and AJAX](https://www.lynda.com/Ajax-tutorials/Welcome/114900/120859-4.html) by Ray Villalobos (Sections 1-4).
+
+## 10. [JQuery Essential Training](https://www.lynda.com/jQuery-tutorials/jQuery-Essential-Training/494389-2.html) by Joe Marini (Sections 1-5).
