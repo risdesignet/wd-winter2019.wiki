@@ -37,3 +37,17 @@
   * Project 3. A Record. Start thinking about a project that incorporates data recorded across a period of time. Begin gathering that data, as well as the media you'll use to help represent that data. Create a wireframe/mockup for __BOTH MOBILE and DESKTOP__ that shows the layout of the site and user interactions. A wireframe would be fine as an initial site plan (as opposed to a total mockup in photoshop or illustrator), however you should also be making considerations about the typefaces you'll use, your color scheme, textures, mood/feel, and any other graphic decisions that will enhance the graphic communication of your data. The goal is to make as many of the design decisions you can before coding your site so you have a good roadmap from which to work.   **DUE WEDNESDAY 1/23**
   * Independent Learning 7. [JavaScript Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html?srchtrk=index%3a1%0alinktypeid%3a2%0aq%3ajavascript+essential%0apage%3a1%0as%3arelevance%0asa%3atrue%0aproducttypeid%3a2) by Morten Rand-Hendriksen (Sections 4, 5, 7, and 9). You can do the challenge exercises as well in sections 6 and 8 for extra practice, but, those exercises while encouraged, will not be graded.
   * Reading 2. Olia Lialina, [Vernacular Web 1](http://art.teleportacia.org/observation/vernacular/) & Alexander R. Galloway, [Jodi's Infrastructure](http://www.e-flux.com/journal/74/59810/jodi-s-infrastructure/)
+
+#### Day 6: JavaScript Objects and Classes
+> __Review Project 2 (De)Design systems, JavaScript Objects lesson__
+* HW
+  * Project 3. A Record. Start thinking about a project that incorporates data recorded across a period of time. Begin gathering that data, as well as the media you'll use to help represent that data. Create a wireframe/mockup for __BOTH MOBILE and DESKTOP__ that shows the layout of the site and user interactions. A wireframe would be fine as an initial site plan (as opposed to a total mockup in photoshop or illustrator), however you should also be making considerations about the typefaces you'll use, your color scheme, textures, mood/feel, and any other graphic decisions that will enhance the graphic communication of your data. The goal is to make as many of the design decisions you can before coding your site so you have a good roadmap from which to work.   **DUE WEDNESDAY 1/23**
+  * Independent Learning 8. [JavaScript and JSON](https://www.lynda.com/JavaScript-tutorials/Welcome/114901/125757-4.html) by Ray Villalobos (Sections 1-4).
+  * Independent Learning 9. [JavaScript and AJAX](https://www.lynda.com/Ajax-tutorials/Welcome/114900/120859-4.html) by Ray Villalobos (Sections 1-4).
+
+#### Day 7: JavaScript Objects and Classes
+> __Review Project 3 A Record Design Mockups, JavaScript Objects lesson, JQuery Lesson__
+* HW
+  * Project 3. A Record. **DUE MONDAY 1/28**
+  * Independent Learning 10. [JQuery Essential Training](https://www.lynda.com/jQuery-tutorials/jQuery-Essential-Training/494389-2.html) by Joe Marini (Sections 1-5).
+  * Reading 3. Samuel Earle, [Capitalism vs. Privacy](https://www.jacobinmag.com/2017/04/google-facebook-informational-capitalism/) & Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/)
