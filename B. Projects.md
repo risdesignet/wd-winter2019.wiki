@@ -4,7 +4,7 @@
 * Compile all of your work into a single website. These should all be linked from an index.html file living at your repository root.
 * Be sure to organize your files into appropriate folders (avoid spaces and capitals)
 * Be consistent in your naming
-* Every Project and Exercise should be in their own respective folder. For online exercises, simply include a screenshot image in the folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. For section 2, be sure to include a link to your in-class presentation as well. Below is a sample folder structure:
+* Every Project and Exercise should be in their own respective folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. In addition, you should have an "About Me" section, and section with all of your reading responses which you posted on Slack. Below is a sample folder structure:
 
 ```
 repository-name(root)
@@ -14,30 +14,36 @@ repository-name(root)
 │
 ├── projects
 │   ├── project1
-│   │    ├── index.html
-│   │    ├── style.css
+│   │    ├── project1.html
+│   │    ├── project1.css
 │   │    └── images
 │   │           ├── img1.jpg
 │   │           ├── img2.jpg
 │   │           └── img3.jpg
 │   ├──project2
-│   │    ├── index.html
-│   │    └── style.css
+│   │    ├── project2.html
+│   │    └── project2.css
 │   .
 │   .
 │   .
 ├── exercises
 │   ├── exercise1
-│   │    ├── index.html
+│   │    ├── ex1.html
 │   │
-│   ├──exercise2
-│   │    ├── index.html
-│   │    └── style.css
+│   ├── exercise2
+│   │    ├── ex2.html
+│   │    └── ex2.css
 │   .
 │   .
 │   .
-├── presentation
+├── about
+│   ├── about.html
+│   ├── about.css
 │   .
+│   .
+├── reading_responses
+│   ├── responses.html
+│   ├── responses.css
 │   .
 │   .
 └── process
