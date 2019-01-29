@@ -51,3 +51,27 @@
   * Project 3. A Record. **DUE MONDAY 1/28**
   * Independent Learning 10. [JQuery Essential Training](https://www.lynda.com/jQuery-tutorials/jQuery-Essential-Training/494389-2.html) by Joe Marini (Sections 1-5).
   * Reading 3. Samuel Earle, [Capitalism vs. Privacy](https://www.jacobinmag.com/2017/04/google-facebook-informational-capitalism/) & Louise Drulhe, [Critical Atlas of Internet](http://internet-atlas.net/)
+
+#### Day 8: Website Planning, Web Tricks
+> __Review Project 3. A Record, Reading Discussions, Website Planning lesson, JQueryUI, Media Queries, Parallax Effect, and Sticky Elements demos__
+* HW
+  * Project 3. A Record. **Finish Mobile Version**
+  * Project 4. Compilation site planning. Create Site Map, Wireframes, and Answer the Following Questions about your Project 4. Compilation Site:
+    * Audience:
+      * Who do you feel are your site's audiences?
+      * What are the demographics of these audiences?
+      * How comfortable with technology is this audience?
+      * Who else is competing for their attention?
+    * Outcomes:
+      * What do you want to persuade your audience to do?
+      * What assumptions do you make concerning your audiences?
+    * Tone and Voice:
+      * What message do you need to get across?
+      * What is the voice and personality you want to give off?
+
+#### Day 9: Web Tools and Libraries
+> __Review Project 4. Compilation Website Plans, Web Tools and Libraries lesson, Coding time__
+* HW
+  * FIX UP/FINISH ALL PREVIOUS PROJECTS, EXERCISES, AND READINGS. If you haven't finished certain projects, exercises, or reading responses, now is the time to make sure everything is complete and polished. You'll want everything done as you put together your compilation site. We will be grading your performance for the course based on what's submitted in the compilation site.
+  * Project 4. Compilation. Come in with a draft of the desktop or mobile version of your compilation site to be critiqued (if you can do both, even better!). Don't forget to include an about me section for you compilation site, as well as a section for all of the process (wire frames, moodboards, site architectures, mockups etc.) drafts you've created for your sites.
+  * Reading 4. [New Clues](https://www.wired.com/story/internet-under-fire-gets-new-manifesto/)

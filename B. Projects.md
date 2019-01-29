@@ -1,9 +1,10 @@
 # Projects
 
-## Compilation
+## Project 4: Compilation
 * Compile all of your work into a single website. These should all be linked from an index.html file living at your repository root.
 * Be sure to organize your files into appropriate folders (avoid spaces and capitals)
 * Be consistent in your naming
+* Site should work for both large and small screens
 * Every Project and Exercise should be in their own respective folder. Include any process images (sketches, etc.) in a process folder, but please do not include raw psd files. In addition, you should have an "About Me" section, and section with all of your reading responses which you posted on Slack. Below is a sample folder structure:
 
 ```
